@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+        <style>
+            body {
+                background-color: rgb(18, 18, 18);
+                height: 90vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .bar {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 30rem;
+                height: 3rem;
+                background-color: rgb(30, 30, 30);
+                border-style: solid;
+                border-radius: 20px;
+                border-color: rgb(85, 85, 85);
+                border-width: 1px;
+            }
+
+            .bar-inputfield {
+                height: 100%;
+                width: 100%;
+            }
+
+            span {
+                display: block;
+                overflow: hidden;
+                width: 100%;
+                height: 100%;
+            }
+
+            #msginput {
+                box-sizing: border-box;
+                width: 100%;
+                height: 100%;
+                border: none;
+                border-radius: 19px 10px 10px 19px;
+                background-color: rgb(30, 30, 30);
+                color: rgb(232, 232, 232);
+                font-size: 15px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                outline: none;
+            }
+
+            #msginput:focus {
+                border: none;
+            }
+
+            .bar-btnsfield {
+                padding-left: 8px;
+                display: flex;
+                height: 100%;
+                width: 20%;
+                justify-content: space-evenly;
+                align-items: center;
+            }
+
+            .bar-sendfield {
+                display: flex;
+                height: 100%;
+                width: 20%;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #sendbtn, #addbtn, #clipbtn {
+                font-size: 1.5rem;
+                color: rgb(189, 189, 189);
+            }
+
+            #sendbtn:hover, #addbtn:hover, #clipbtn {
+                cursor: pointer;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <div class="bar">
+            <div class="bar-btnsfield">
+                <i class="ph ph-paperclip" id="clipbtn"></i>
+                <i class="ph ph-plus" id="addbtn"></i>
+            </div>
+
+            <div class="bar-inputfield">
+                <span><input type="text" name="msginput" id="msginput" placeholder="Type your message here..."></span>
+            </div>
+
+            <div class="bar-sendfield">
+                <i class="ph ph-paper-plane-tilt" id="sendbtn"></i>
+            </div>
+        </div>
+    </body>
+</html>
