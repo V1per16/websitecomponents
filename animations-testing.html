@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Animations Default</title>
+
+        <style>
+            * {
+                padding: 0;
+                margin: 0;
+            }
+
+            @font-face {
+                font-family: Nunito-Bold;
+                src: url(Nunito/static/Nunito-Bold.ttf);
+            }
+
+            @font-face {
+                font-family: Nunito-SemiBold;
+                src: url(Nunito/Nunito-VariableFont_wght.ttf);
+            }
+
+            @keyframes fade-out {
+                0% {
+                    opacity: 1;
+                    scale: 1;
+                }
+
+                100% {
+                    opacity: 0;
+                    scale: 0;
+                }
+            }
+
+            @keyframes fade-in {
+                0% {
+                    opacity: 0;
+                    scale: 0.5;
+                }
+
+                100% {
+                    opacity: 1;
+                    scale: 1;
+                }
+            }
+
+            body {
+                font-family: Nunito-Bold;
+                background: whitesmoke;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                overflow: scroll;
+            }
+
+            .hero-container {
+                height: 100vh;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                animation: fade-out linear;
+                animation-timeline: view();
+                animation-range: exit 0% exit 100%;
+            }
+
+            .main-container {
+                border: #ccc solid 3px;
+                border-radius: 40px;
+                height: 100vh;
+                width: 90%;
+                isolation: isolate;
+
+                animation: fade-in linear;
+                animation-timeline: view();
+                animation-range: entry 0% entry 100%;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="hero-container">
+            <h1>Title </h1>
+        </div>
+
+        <div class="main-container">
+
+        </div>
+    </body>
+</html>
