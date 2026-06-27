@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculator</title>
+        
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+
+            @font-face {
+                font-family: Nunito-Bold;
+                src: url(Nunito/static/Nunito-Bold.ttf);
+            }
+
+            @font-face {
+                font-family: Nunito-SemiBold;
+                src: url(Nunito/Nunito-VariableFont_wght.ttf);
+            }
+
+            body {
+                font-family: Nunito-bold;
+                background-color: rgb(10, 10, 10);
+                height: 100vh;
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .calc-wrapper {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                height: 50vh;
+                width: 30vh;
+
+                padding: 1rem;
+
+                border: 2px solid #333;
+                border-radius: 20px;
+            }
+
+            .calc-container {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .calc-solution-screen {
+                height: 5rem;
+
+                border: 1px solid #7e7e7e;
+                border-radius: 10px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="calc-wrapper">
+            <div class="calc-container">
+                <div class="calc-solution-screen">
+                    <div class="display">
+                        <p id="output" class="output-field"></p>
+                    </div>
+                </div>
+
+                <div class="calc-btns-screen">
+                    <div class="num-btns-container">
+                        <button type="button" class="num-btn">1</button>
+                        <button type="button" class="num-btn">2</button>
+                        <button type="button" class="num-btn">3</button>
+                        <button type="button" class="num-btn">4</button>
+                        <button type="button" class="num-btn">5</button>
+                        <button type="button" class="num-btn">6</button>
+                        <button type="button" class="num-btn">7</button>
+                        <button type="button" class="num-btn">8</button>
+                        <button type="button" class="num-btn">9</button>
+                        <button type="button" class="num-btn">.</button>
+                        <button type="button" class="num-btn">0</button>
+                        <button type="button" class="num-btn">+/-</button>
+                    </div>
+                    
+                    <div class="func-btns-container">
+                        <button type="button" class="func-btn">Del</button>
+                        <button type="button" class="func-btn">AC</button>
+                        <button type="button" class="func-btn">+</button>
+                        <button type="button" class="func-btn">-</button>
+                        <button type="button" class="func-btn">*</button>
+                        <button type="button" class="func-btn">/</button>
+                        <button type="button" class="func-btn">=</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
